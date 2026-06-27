@@ -1,0 +1,9 @@
+{
+  "source": "IBGE-API",
+  "filepath": "C:\\Users\\Wagner Silva\\radar-saude-brasil\\data\\raw\\ibge\\populacao\\ano=2026\\populacao_BR_api.csv",
+  "collected_at": "2026-06-10T02:40:01.104188",
+  "hash": "0055cbcd3d10be31ecef928eb08d284d",
+  "license": "Dados Abertos - Ministério da Saúde / InfoDengue Fiocruz",
+  "cobertura": "BR",
+  "records": 5571
+}

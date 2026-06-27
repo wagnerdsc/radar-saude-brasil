@@ -1,0 +1,9 @@
+{
+  "source": "INMET-CLIMA",
+  "filepath": "C:\\Users\\Wagner Silva\\radar-saude-brasil\\data\\raw\\inmet\\clima\\ano=2026\\clima_GO.csv",
+  "collected_at": "2026-06-10T01:46:02.626135",
+  "hash": "bac55daa3afe179ea8313e3e1ad85f3e",
+  "license": "Dados Abertos - Ministério da Saúde",
+  "uf": "GO",
+  "records": 2288
+}

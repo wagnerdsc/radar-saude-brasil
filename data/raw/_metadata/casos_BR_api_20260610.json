@@ -1,0 +1,15 @@
+{
+  "source": "INFODENGUE-API",
+  "filepath": "C:\\Users\\Wagner Silva\\radar-saude-brasil\\data\\raw\\datasus\\casos\\ano=2026\\casos_BR_api.csv",
+  "collected_at": "2026-06-10T02:40:16.021622",
+  "hash": "d5b07c6775b303663fcd5ec2ef62c8d9",
+  "license": "Dados Abertos - Ministério da Saúde / InfoDengue Fiocruz",
+  "cobertura": "BR",
+  "doencas": [
+    "dengue",
+    "chikungunya",
+    "zika"
+  ],
+  "municipios": 100,
+  "records": 15000
+}

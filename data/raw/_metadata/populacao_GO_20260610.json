@@ -1,0 +1,9 @@
+{
+  "source": "IBGE-POPULACAO",
+  "filepath": "C:\\Users\\Wagner Silva\\radar-saude-brasil\\data\\raw\\ibge\\populacao\\ano=2026\\populacao_GO.csv",
+  "collected_at": "2026-06-10T01:46:02.601623",
+  "hash": "1ee4c13e68707546a5e4321984a741f3",
+  "license": "Dados Abertos - Ministério da Saúde",
+  "uf": "GO",
+  "records": 44
+}

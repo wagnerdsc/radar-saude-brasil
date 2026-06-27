@@ -1,0 +1,9 @@
+{
+  "source": "DATASUS-DENGUE",
+  "filepath": "C:\\Users\\Wagner Silva\\radar-saude-brasil\\data\\raw\\datasus\\dengue\\ano=2026\\casos_dengue_GO_20260610.csv",
+  "collected_at": "2026-06-10T01:46:02.596102",
+  "hash": "d9d2abc4924f436b105c5889303329bc",
+  "license": "Dados Abertos - Ministério da Saúde",
+  "uf": "GO",
+  "records": 2288
+}

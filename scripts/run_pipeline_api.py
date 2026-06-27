@@ -1,0 +1,14 @@
+"""Script de execução do pipeline com APIs reais (uso: python scripts/run_pipeline_api.py)."""
+import os
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+os.environ.setdefault("COBERTURA", "BR")
+os.environ.setdefault("API_MAX_MUNICIPIOS", "30")
+
+if __name__ == "__main__":
+    from pipelines.run_all import main
+    main()

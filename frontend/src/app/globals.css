@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  --risk-baixo: #22c55e;
+  --risk-moderado: #eab308;
+  --risk-alto: #f97316;
+  --risk-critico: #ef4444;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+}
+
+.risk-badge-baixo { @apply bg-green-100 text-green-800 border-green-300; }
+.risk-badge-moderado { @apply bg-yellow-100 text-yellow-800 border-yellow-300; }
+.risk-badge-alto { @apply bg-orange-100 text-orange-800 border-orange-300; }
+.risk-badge-critico { @apply bg-red-100 text-red-800 border-red-300; }
